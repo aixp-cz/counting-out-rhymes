@@ -1,0 +1,41 @@
+{
+  "_comment": "Ukázka formátu. Slabiky uvnitř slova odděluje '·', slova mezera. '*' před slabikou = sem padá ukázání při počítání po dobách. Neslabičné předložky (z, k, s, v) se píší s podtržítkem k následujícímu slovu.",
+  "rhymes": [
+    {
+      "id": "ententyky",
+      "title": "Ententýky, dva špalíky",
+      "lines": [
+        "Ententýky, dva špalíky,",
+        "čert vyletěl z elektriky,",
+        "bez klobouku bos,",
+        "natloukl si nos."
+      ],
+      "marked": [
+        "*En·ten·*tý·ky *dva špa·*lí·ky",
+        "*čert vy·*le·těl *z_e·lek·*tri·ky",
+        "*bez klo·*bou·ku *bos",
+        "*na·tlou·*kl si *nos"
+      ],
+      "tail": null,
+      "source": "https://example.invalid/doplnit",
+      "source_note": "ukázka, znění zpaměti",
+      "confidence": "low"
+    },
+    {
+      "id": "mexiko",
+      "title": "My jsme žáci z Mexika",
+      "lines": [
+        "My jsme žáci z Mexika,",
+        "kdo se směje, ten pyká."
+      ],
+      "marked": [
+        "*My jsme *žá·ci *z_Me·xi·*ka",
+        "*kdo se *smě·je *ten py·*ká"
+      ],
+      "tail": null,
+      "source": "https://example.invalid/doplnit",
+      "source_note": "ukázka, znění zpaměti",
+      "confidence": "low"
+    }
+  ]
+}

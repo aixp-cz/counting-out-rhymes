@@ -1,0 +1,189 @@
+{
+  "_comment": "Doplněk k rhymes.json: lidová/anonymní rozpočítadla z promaminky.cz (autor na stránce neuveden). Schéma a pravidlo dob stejné jako v rhymes.json (_beat_rule).",
+  "rhymes": [
+    {
+      "id": "liska-siska-pampeliska",
+      "title": "Šiška, liška, pampeliška",
+      "lines": [
+        "Šiška, liška, pampeliška,",
+        "zabloudila v lese myška.",
+        "Ten, ten, ten,",
+        "vyhodí ji z kola ven!"
+      ],
+      "marked": [
+        "*Šiš·ka *liš·ka *pam·pe·*liš·ka",
+        "*za·blou·*di·la *v_le·se *myš·ka",
+        "*Ten *ten *ten",
+        "*vy·ho·*dí ji *z_ko·la *ven"
+      ],
+      "tail": null,
+      "source": "https://www.promaminky.cz/rikadla-a-basnicky/rozpocitavadla-62/siska-liska-pampeliska-8001",
+      "source_note": "promaminky.cz, bez autora. Kus 8024 'Liška, liška, pampeliška' má jinou pointu ('Ten, ten, ten, vyvede ji ven.').",
+      "confidence": "high"
+    },
+    {
+      "id": "en-ten-tiky",
+      "title": "En ten tíky, dva špendlíky",
+      "lines": [
+        "En ten tíky, dva špendlíky,",
+        "čert vyletěl z elektriky.",
+        "Bába se ho lekla,",
+        "na kolena klekla.",
+        "En ten ben,",
+        "a ty, honem z kola ven!"
+      ],
+      "marked": [
+        "*En ten *tí·ky *dva špen·*dlí·ky",
+        "*čert vy·*le·těl *z_e·lek·*tri·ky",
+        "*Bá·ba *se ho *lek·la",
+        "*na ko·*le·na *klek·la",
+        "*En *ten *ben",
+        "*a ty *ho·nem *z_ko·la *ven"
+      ],
+      "tail": null,
+      "source": "https://www.promaminky.cz/rikadla-a-basnicky/rozpocitavadla-62/en-ten-tiky-5998",
+      "source_note": "promaminky.cz, bez autora. Příbuzné 'ententyky' v rhymes.json, ale jiné pokračování (bába se lekla).",
+      "confidence": "high"
+    },
+    {
+      "id": "ben-ben-ben",
+      "title": "Ben, ben, ben",
+      "lines": [
+        "Ben, ben, ben,",
+        "blechy ven",
+        "a vajíčka do košíčka sem."
+      ],
+      "marked": [
+        "*Ben *ben *ben",
+        "*ble·chy *ven",
+        "*a va·*jíč·ka *do ko·*šíč·ka *sem"
+      ],
+      "tail": null,
+      "source": "https://www.promaminky.cz/rikadla-a-basnicky/rozpocitavadla-62/ben-ben-ben-6933",
+      "source_note": "promaminky.cz, bez autora; jen 3 řádky, mírně nejasné, zda je to celé.",
+      "confidence": "medium"
+    },
+    {
+      "id": "cary-mary",
+      "title": "Čáry, máry",
+      "lines": [
+        "Čáry, máry, bič,",
+        "ztratil se nám klíč.",
+        "Zlatá rybko, víš-li o něm,",
+        "pověz nám to, honem, honem,",
+        "než půjdeme pryč."
+      ],
+      "marked": [
+        "*Čá·ry *má·ry *bič",
+        "*ztra·til *se nám *klíč",
+        "*zla·tá *ryb·ko *víš·li *o něm",
+        "*po·věz *nám to *ho·nem *ho·nem",
+        "*než půj·*de·me *pryč"
+      ],
+      "tail": null,
+      "source": "https://www.promaminky.cz/rikadla-a-basnicky/rozpocitavadla-62/cary-mary-3310",
+      "source_note": "promaminky.cz, bez autora.",
+      "confidence": "high"
+    },
+    {
+      "id": "ementhal",
+      "title": "Ementál",
+      "lines": [
+        "Kolo, kolo sýra,",
+        "a v něm samá díra.",
+        "Kdo ty díry vyvrtal,",
+        "ten udělal ementál.",
+        "Kdo ho vrtal celý den,",
+        "provrtá se z kola ven."
+      ],
+      "marked": [
+        "*Ko·lo *ko·lo *sý·ra",
+        "*a v_něm *sa·má *dí·ra",
+        "*kdo ty *dí·ry *vy·vr·*tal",
+        "*ten u·*dě·lal *e·men·*tál",
+        "*kdo ho *vr·tal *ce·lý *den",
+        "*pro·vr·*tá se *z_ko·la *ven"
+      ],
+      "tail": null,
+      "source": "https://www.promaminky.cz/rikadla-a-basnicky/rozpocitavadla-62/emental-8003",
+      "source_note": "promaminky.cz, bez autora. Kus 'Kolo' (kolo-5861, zdroj abatar.cz) je zkrácená varianta. Doby na 'vyvrtal' předpokládají slabikotvorné r (vy·vr·tal).",
+      "confidence": "high"
+    },
+    {
+      "id": "jup-jup",
+      "title": "Jup, jup, dup, dup",
+      "lines": [
+        "Jup, jup, jupity,",
+        "Jenda není umytý.",
+        "Dup, dup, dupity,",
+        "dá vodu do ulity."
+      ],
+      "marked": [
+        "*Jup jup *ju·pi·*ty",
+        "*Jen·da *ne·ní *u·my·*tý",
+        "*Dup dup *du·pi·*ty",
+        "*dá vo·*du do *u·li·*ty"
+      ],
+      "tail": null,
+      "source": "https://www.promaminky.cz/rikadla-a-basnicky/rozpocitavadla-62/jup-jup-dup-dup-4657",
+      "source_note": "promaminky.cz, bez autora. Doby: opakované 'jup jup' bráno trochejsky (doba na 1. a 3. slabice); lze číst i jako 3 doby v prvním řádku.",
+      "confidence": "medium"
+    },
+    {
+      "id": "va-va-va",
+      "title": "Va, va, va",
+      "lines": [
+        "Va, va, va, únava,",
+        "noha je bolavá.",
+        "Ví, ví, ví, Jan to ví,",
+        "mámě to nepoví."
+      ],
+      "marked": [
+        "*Va va *va ú·*na·va",
+        "*no·ha *je bo·*la·vá",
+        "*Ví ví *ví Jan *to ví",
+        "*má·mě *to ne·*po·ví"
+      ],
+      "tail": null,
+      "source": "https://www.promaminky.cz/rikadla-a-basnicky/rozpocitavadla-62/va-va-va-4655",
+      "source_note": "promaminky.cz, bez autora. Doby nejisté (opakování va va va může být každé s dobou).",
+      "confidence": "medium"
+    },
+    {
+      "id": "an-don-dydyon",
+      "title": "An don, dydyón",
+      "lines": [
+        "An don, dydyón, cíve kopión,",
+        "anaraka, levá ruka, ten líšeňský zvon."
+      ],
+      "marked": [
+        "*An don *dy·dy·*ón cí·*ve ko·*pi·ón",
+        "*a·na·*ra·ka *le·vá *ru·ka *ten lí·*šeň·ský *zvon"
+      ],
+      "tail": null,
+      "source": "https://www.promaminky.cz/rikadla-a-basnicky/rozpocitavadla-62/an-don-dydyon-6922",
+      "source_note": "promaminky.cz, bez autora, hanácko/moravské znění; doby i slabikování (dy·dy·ón, ko·pi·ón) jsou odhad; druhý řádek nepravidelný.",
+      "confidence": "low"
+    },
+    {
+      "id": "aka-fuka",
+      "title": "Aka fuka",
+      "lines": [
+        "Aka fuka funda luka,",
+        "funda kava keven duka.",
+        "Ak fuk funda luk,",
+        "funda kava keven duk."
+      ],
+      "marked": [
+        "*A·ka *fu·ka *fun·da *lu·ka",
+        "*fun·da *ka·va *ke·ven *du·ka",
+        "*Ak fuk *fun·da *luk",
+        "*fun·da *ka·va *ke·ven *duk"
+      ],
+      "tail": null,
+      "source": "https://www.promaminky.cz/rikadla-a-basnicky/rozpocitavadla-62/aka-fuka-5996",
+      "source_note": "promaminky.cz, bez autora; zařazeno v rubrice rozpočítadel, ale text je nesmyslná říkanka (nevím, jestli se opravdu rozpočítává).",
+      "confidence": "medium"
+    }
+  ]
+}
